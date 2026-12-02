@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Politique de confidentialité — Vigie</title>
+<title>Politique de confidentialité : Vigie</title>
 <style>
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
@@ -25,51 +25,54 @@
 </head>
 <body>
 
-<h1>Politique de confidentialité — Vigie</h1>
-<p class="updated">Dernière mise à jour : 14 septembre 2026</p>
-
+<h1>Politique de confidentialité : Vigie</h1>
+<p class="updated">Dernière mise à jour : 3 décembre 2026</p>
 <h2>En bref</h2>
-<p>Vigie est une application 100&nbsp;% locale. Elle ne collecte, ne vend et ne partage aucune de vos données personnelles ou professionnelles. Il n'existe aucun compte, aucun serveur, aucun système d'analyse d'usage (analytics) ni de publicité.</p>
-
+<p>Vigie fonctionne sur votre appareil. L&#x27;éditeur ne dispose d&#x27;aucun serveur, ne crée aucun compte chez lui, ne vend ni ne partage vos données. Il n&#x27;y a ni publicité ni outil d&#x27;analyse d&#x27;usage.</p>
+<p>Vos données peuvent sortir de votre appareil dans deux cas, tous deux sous votre contrôle :</p>
+<ul>
+  <li><strong>Si vous reliez un compte SUPER PDP</strong> et déposez une facture : la facture part chez SUPER PDP, plateforme agréée par l&#x27;administration, qui l&#x27;achemine à votre client. Rien ne part tant que vous n&#x27;avez pas relié de compte et touché « Déposer ».</li>
+  <li><strong>Si vous êtes connecté(e) à iCloud</strong> : vos données se synchronisent entre vos appareils par votre iCloud privé, auquel l&#x27;éditeur n&#x27;a pas accès.</li>
+</ul>
 <h2>Où sont stockées vos données</h2>
 <p>Toutes les données que vous saisissez dans Vigie (profil, identité et logo de votre entreprise, encaissements, dépenses, clients, devis, factures, réglages) sont stockées :</p>
 <ul>
-  <li><strong>Localement sur votre appareil</strong>, dans le stockage protégé de l'application (SwiftData).</li>
-  <li><strong>Optionnellement, dans votre iCloud privé</strong>, si vous êtes connecté(e) à iCloud sur votre appareil : Vigie utilise la synchronisation privée CloudKit d'Apple pour sauvegarder vos données entre vos appareils. Cette synchronisation passe exclusivement par votre compte iCloud personnel — l'éditeur de l'application n'y a jamais accès et ne dispose d'aucun serveur pour les recevoir.</li>
+  <li><strong>Localement sur votre appareil</strong>, dans le stockage protégé de l&#x27;application.</li>
+  <li><strong>Optionnellement, dans votre iCloud privé</strong>, si vous êtes connecté(e) à iCloud sur votre appareil : Vigie utilise la synchronisation privée CloudKit d&#x27;Apple pour retrouver vos données sur vos autres appareils. Elle passe exclusivement par votre compte iCloud personnel : l&#x27;éditeur n&#x27;y a jamais accès et ne dispose d&#x27;aucun serveur pour les recevoir.</li>
 </ul>
-<p>Vous pouvez à tout moment exporter une copie de vos données (Réglages → Sauvegarde) au format JSON, que vous conservez et partagez comme vous le souhaitez.</p>
-
+<p>Vous pouvez à tout moment exporter une copie de vos données (Réglages, Sauvegarde) au format JSON, que vous conservez et partagez comme vous le souhaitez.</p>
+<h2>Facturation électronique avec SUPER PDP</h2>
+<p>À partir du 1er septembre 2027, les factures entre professionnels devront passer par une plateforme agréée. Vigie se branche pour cela à SUPER PDP (SUPER PDP SAS, RCS Paris 853 322 915), plateforme agréée par la Direction générale des Finances publiques. Ce service est facultatif : Vigie fonctionne entièrement sans.</p>
+<p><strong>Relier un compte.</strong> La page de connexion s&#x27;ouvre dans une fenêtre sécurisée de Safari, au nom de SUPER PDP. Vous y créez votre compte ou vous vous y connectez. Le numéro SIREN de votre profil Vigie est prérempli dans cette page. SUPER PDP vérifie votre identité à l&#x27;aide d&#x27;une pièce d&#x27;identité, par son propre prestataire : Vigie ne voit ni votre mot de passe ni votre pièce d&#x27;identité. Vigie reçoit seulement une autorisation, conservée dans le trousseau de votre appareil et qui ne se synchronise pas avec vos autres appareils. « Délier ce compte » l&#x27;efface. Vigie ne vous inscrit pas à la réception de vos factures chez SUPER PDP.</p>
+<p><strong>Ce qui est envoyé, et quand.</strong> Uniquement lorsque vous touchez « Déposer » sur une facture : la facture au format Factur-X, avec votre identité, celle de votre client (nom ou dénomination, adresse, numéro SIREN ou SIRET, e-mail s&#x27;il sert d&#x27;adresse de facturation électronique), les lignes et les montants. Vigie interroge ensuite SUPER PDP pour suivre ce que devient la facture, et peut y lire les factures que vous recevez, y compris en arrière-plan quand iOS le permet. Ces échanges sont chiffrés (HTTPS).</p>
+<p><strong>Ce que voit l&#x27;éditeur.</strong> L&#x27;éditeur paie le service SUPER PDP pour ses utilisateurs. À ce titre, sa console SUPER PDP lui indique les entreprises reliées à Vigie (nom, numéro SIREN, pays, code postal, état de la vérification d&#x27;identité) et le nombre de factures traitées. Il ne reçoit pas vos factures.</p>
+<p><strong>Chez SUPER PDP.</strong> Vos factures sont conservées et traitées par SUPER PDP selon ses propres conditions et sa politique de confidentialité, disponibles sur superpdp.tech. Une facture émise doit être conservée dix ans : la plateforme ne peut pas toujours l&#x27;effacer à votre demande.</p>
 <h2>Les données de vos clients</h2>
-<p>Pour établir vos devis et vos factures, vous pouvez enregistrer dans Vigie des informations sur vos clients : nom ou dénomination, adresse, e-mail, téléphone, numéro SIREN ou SIRET. Ces informations sont stockées exactement comme vos autres données — sur votre appareil et, le cas échéant, dans votre iCloud privé — et l'éditeur de l'application n'y a jamais accès.</p>
-<p>Vous restez responsable de ces données vis-à-vis de vos clients, comme pour tout fichier client que vous tenez. Les documents que vous produisez (PDF, CSV, PDF Factur-X) ne quittent votre appareil que lorsque vous les partagez vous-même, par le partage d'iOS, l'impression ou l'enregistrement dans Fichiers.</p>
-
-<h2>Ce que l'application ne fait pas</h2>
+<p>Pour établir vos devis et vos factures, vous pouvez enregistrer dans Vigie des informations sur vos clients : nom ou dénomination, adresse, e-mail, téléphone, numéro SIREN ou SIRET. Ces informations sont stockées comme vos autres données, sur votre appareil et, le cas échéant, dans votre iCloud privé. Celles qui figurent sur une facture partent chez SUPER PDP lorsque vous la déposez (le téléphone n&#x27;y figure pas).</p>
+<p>Vous restez responsable de ces données vis-à-vis de vos clients, comme pour tout fichier client que vous tenez. Les documents que vous produisez (PDF, CSV, PDF Factur-X) ne quittent votre appareil que lorsque vous les partagez vous-même, par le partage d&#x27;iOS, l&#x27;impression ou l&#x27;enregistrement dans Fichiers.</p>
+<h2>Ce que l&#x27;application ne fait pas</h2>
 <ul>
-  <li>Elle ne crée pas de compte utilisateur et ne demande ni email ni mot de passe.</li>
-  <li>Elle n'intègre aucun outil d'analyse d'usage ni de publicité tiers.</li>
-  <li>Elle ne transmet aucune donnée à un serveur — l'application fonctionne sans connexion réseau pour l'ensemble de ses fonctionnalités de suivi.</li>
-  <li>Elle ne revend ni ne partage aucune information avec des tiers.</li>
+  <li>Elle ne crée pas de compte chez l&#x27;éditeur et ne vous demande ni e-mail ni mot de passe. Le compte SUPER PDP, facultatif, se crée sur le site de SUPER PDP.</li>
+  <li>Elle n&#x27;intègre aucun outil d&#x27;analyse d&#x27;usage ni de publicité.</li>
+  <li>Elle ne transmet aucune donnée à un serveur de l&#x27;éditeur : il n&#x27;en existe aucun. Toutes les fonctions de suivi marchent sans connexion.</li>
+  <li>Elle ne vend ni ne partage vos informations. Elle les transmet à SUPER PDP seulement quand vous déposez une facture.</li>
 </ul>
-
 <h2>Fonctionnalités utilisant des capacités spécifiques de votre appareil</h2>
 <ul>
-  <li><strong>Appareil photo / photothèque</strong> (fonctionnalité de scan de facture, réservée à l'abonnement Pro) : les images sont analysées directement sur votre appareil (reconnaissance de texte embarquée d'Apple). Aucune image n'est envoyée à un serveur. Vous confirmez toujours les informations extraites avant tout enregistrement.</li>
-  <li><strong>Notifications</strong> : les rappels d'échéance et alertes de seuil sont programmés localement sur votre appareil. Aucune notification ne transite par un serveur tiers.</li>
-  <li><strong>Synchronisation iCloud en arrière-plan</strong> : lorsque vos données changent sur un de vos appareils, Apple peut réveiller brièvement l'application sur les autres pour les mettre à jour, au moyen d'une notification silencieuse. Cette notification ne contient pas vos données et ne passe par aucun serveur de l'éditeur.</li>
-  <li><strong>Diagnostics techniques (MetricKit)</strong> : le système d'exploitation peut générer des rapports de plantage ou de performance. Ces rapports restent stockés localement dans l'espace de l'application et ne sont jamais transmis automatiquement par l'application elle-même.</li>
+  <li><strong>Appareil photo et photothèque</strong> (scan de facture, réservé à l&#x27;abonnement) : les images sont analysées directement sur votre appareil, par la reconnaissance de texte embarquée d&#x27;Apple. Aucune image, aucun texte lu n&#x27;est envoyé à un serveur. Vous confirmez toujours les informations extraites avant tout enregistrement.</li>
+  <li><strong>Notifications</strong> : les rappels d&#x27;échéance et les alertes de seuil sont programmés localement sur votre appareil. Aucune notification ne transite par un serveur tiers.</li>
+  <li><strong>Synchronisation iCloud en arrière-plan</strong> : lorsque vos données changent sur un de vos appareils, Apple peut réveiller brièvement l&#x27;application sur les autres pour les mettre à jour, au moyen d&#x27;une notification silencieuse. Cette notification ne contient pas vos données et ne passe par aucun serveur de l&#x27;éditeur.</li>
+  <li><strong>Diagnostics techniques (MetricKit)</strong> : le système peut générer des rapports de plantage ou de performance. Ils restent stockés dans l&#x27;espace de l&#x27;application et ne sont jamais transmis par l&#x27;application elle-même.</li>
 </ul>
-
 <h2>Achats et abonnements</h2>
-<p>Les achats (abonnement Vigie Pro) sont traités intégralement par Apple via StoreKit. L'éditeur de l'application ne reçoit aucune information de paiement (numéro de carte, etc.) — ces données sont gérées selon la politique de confidentialité d'Apple.</p>
-
+<p>Les achats (abonnement Vigie Pro) sont traités intégralement par Apple. L&#x27;éditeur ne reçoit aucune information de paiement (numéro de carte, etc.) : ces données sont gérées selon la politique de confidentialité d&#x27;Apple.</p>
 <h2>Vos droits</h2>
-<p>Comme aucune donnée personnelle n'est collectée ni transmise par l'application, il n'y a rien à supprimer ou à rectifier de notre côté&nbsp;: vos données vous appartiennent et restent sur votre appareil (et, le cas échéant, dans votre iCloud personnel). Vous pouvez supprimer l'ensemble de vos données à tout moment en désinstallant l'application, ou supprimer des entrées individuellement dans l'application.</p>
-
+<p>Vos données sont sur votre appareil, et, le cas échéant, dans votre iCloud personnel. Vous pouvez les supprimer à tout moment en désinstallant l&#x27;application, ou entrée par entrée dans l&#x27;application.</p>
+<p>Si vous avez relié un compte SUPER PDP, l&#x27;éditeur détient seulement ce que lui montre sa console (voir plus haut). Vous pouvez lui demander d&#x27;y accéder, de le rectifier ou de le supprimer à l&#x27;adresse ci-dessous : il délie alors votre entreprise et transmet votre demande à SUPER PDP, sous réserve des durées légales de conservation des factures. Vous pouvez aussi vous adresser directement à SUPER PDP, ou résilier votre compte chez eux. Vous disposez enfin du droit d&#x27;introduire une réclamation auprès de la CNIL.</p>
 <h2>Contact</h2>
 <p>Pour toute question relative à cette politique de confidentialité : <a href="mailto:alexandre.voisin@ediinsight.app">alexandre.voisin@ediinsight.app</a></p>
-
 <footer>
-  Ce document décrit les pratiques réelles de l'application Vigie au 14 septembre 2026. Il pourra être mis à jour si de nouvelles fonctionnalités le nécessitent — la date de dernière mise à jour est indiquée en haut de page.
+<p>Ce document décrit les pratiques réelles de l&#x27;application Vigie au 3 décembre 2026. Il pourra être mis à jour si de nouvelles fonctionnalités le nécessitent. La date de dernière mise à jour est indiquée en haut de page.</p>
 </footer>
 
 </body>
