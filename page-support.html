@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Support — Vigie</title>
+<title>Support Vigie</title>
 <style>
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
@@ -16,7 +16,9 @@
   }
   h1 { font-size: 1.6em; margin-bottom: 24px; }
   h2 { font-size: 1.15em; margin-top: 2em; border-top: 1px solid #e5e5ea; padding-top: 1em; }
-  p.question { font-weight: 600; margin-bottom: 0.2em; }
+  p.question { font-weight: 600; margin-bottom: 0.2em; margin-top: 1.4em; }
+  ul { padding-left: 1.2em; margin-top: 0.3em; }
+  li { margin-bottom: 0.3em; }
   a { color: #047857; }
   .contact-box {
     background: #ecfdf5;
@@ -25,37 +27,77 @@
     padding: 16px 20px;
     margin-bottom: 32px;
   }
+  .maj { color: #6e6e73; font-size: 0.85em; }
 </style>
 </head>
 <body>
 
-<h1>Support — Vigie</h1>
+<h1>Support Vigie</h1>
 
 <div class="contact-box">
-  <p class="question">Une question, un bug, une suggestion ?</p>
+  <p class="question" style="margin-top:0">Une question, un bug, une suggestion ?</p>
   <p>Écrivez-moi directement : <a href="mailto:alexandre.voisin@ediinsight.app">alexandre.voisin@ediinsight.app</a></p>
-  <p>Je réponds personnellement à chaque message (application développée en solo).</p>
+  <p>Je réponds personnellement à chaque message : Vigie est développée par une seule personne, sur iPhone, iPad et Android.</p>
 </div>
 
-<h2>Questions fréquentes</h2>
+<h2>Importer votre historique</h2>
+
+<p class="question">Comment reprendre mes recettes et mes dépenses déjà tenues ailleurs ?</p>
+<p>Dans l'onglet <strong>Mes comptes</strong>, touchez <strong>+</strong> (Ajouter), puis <strong>Importer un fichier (CSV)</strong>. Vigie accepte :</p>
+<ul>
+  <li>un tableur (Excel, Numbers, Google Sheets) enregistré au format CSV ;</li>
+  <li>l'export CSV d'une autre application de gestion ;</li>
+  <li>le relevé de votre compte professionnel au format CSV.</li>
+</ul>
+<p>Vigie reconnaît les colonnes (date, montant ou crédit et débit, libellé, client ou fournisseur, mode de paiement, catégorie) et vous les montre : vous pouvez corriger chacune avant d'importer. L'import est réservé à Vigie Pro.</p>
+
+<p class="question">Que fait Vigie d'un relevé bancaire ?</p>
+<p>Elle sépare les entrées et les sorties et propose une place pour chaque ligne d'après son libellé : recette, dépense avec sa catégorie, cotisations Urssaf, impôts, virement vers votre compte personnel, apport personnel, retrait ou dépôt d'espèces. Les cotisations, impôts et virements personnels font bouger le solde du compte sans entrer dans vos livres.</p>
+<p>Sur un relevé, <strong>aucune ligne n'est cochée d'office</strong> : vous vérifiez la place proposée, la changez si besoin, cochez ce que vous voulez reprendre, puis importez.</p>
+
+<p class="question">Comment obtenir mon relevé au format CSV ?</p>
+<p>Dans l'espace en ligne de votre banque, ouvrez la liste des opérations du compte professionnel et cherchez <strong>Exporter</strong> ou <strong>Télécharger</strong>. Choisissez le format <strong>CSV</strong> (parfois appelé « CSV Excel ») et la période voulue. Les formats PDF, OFX ou QIF ne sont pas lus. Envoyez-vous ensuite le fichier ou enregistrez-le dans Fichiers (iPhone) ou Téléchargements (Android) pour l'ouvrir depuis Vigie.</p>
+
+<p class="question">Pourquoi certaines lignes sont-elles écartées ?</p>
+<p>Vigie ne devine jamais une date ni un montant. Une ligne est écartée, avec la raison affichée, si sa date ou son montant est illisible, si sa date est dans le futur ou antérieure à la création de votre entreprise. Une ligne identique à une écriture déjà présente (même jour, même montant, même livre) est signalée « déjà dans Vigie » et n'est pas cochée.</p>
+
+<p class="question">Je me suis trompé, comment annuler ?</p>
+<p>Juste après l'import, touchez <strong>Annuler cet import</strong> : toutes les écritures créées par cet import sont retirées. Une fois l'écran fermé, chaque écriture se supprime individuellement dans Mes comptes.</p>
+
+<h2>Facturation électronique</h2>
+
+<p class="question">Comment déposer mes factures et recevoir celles de mes fournisseurs ?</p>
+<p>Dans <strong>Réglages</strong>, puis <strong>Facturation électronique</strong>, reliez votre compte <strong>SUPER PDP</strong>, plateforme agréée par l'administration fiscale. La connexion se fait sur la page de SUPER PDP : Vigie ne voit jamais votre mot de passe. Une fois le compte relié, vos factures aux professionnels se déposent en un geste au format Factur-X, et les factures reçues s'affichent dans Vigie.</p>
+<p>Vigie n'est pas une plateforme agréée. L'ouverture du compte, la vérification d'identité de l'entreprise et l'inscription à la réception se font chez SUPER PDP, à ses conditions.</p>
+
+<h2>Vos données</h2>
 
 <p class="question">Mes données sont-elles envoyées quelque part ?</p>
-<p>Non. Vigie fonctionne 100&nbsp;% en local sur votre appareil. Voir la <a href="./politique-confidentialite.html">politique de confidentialité</a> pour le détail.</p>
+<p>Il n'y a aucun serveur chez l'éditeur et aucun compte Vigie. Vos données restent sur votre appareil, avec une sauvegarde optionnelle dans votre iCloud (iPhone, iPad) ou votre Google Drive (Android). Seules les factures électroniques que vous choisissez de déposer partent chez SUPER PDP. Le détail est dans la politique de confidentialité <a href="./politique-confidentialite.html">iPhone et iPad</a> ou <a href="./politique-confidentialite-android.html">Android</a>.</p>
 
 <p class="question">Comment sauvegarder mes données ou changer d'appareil ?</p>
-<p>Réglages → Sauvegarde, dans l'app. Vous pouvez exporter un fichier de sauvegarde complet, ou activer la synchronisation iCloud privée si vous êtes connecté(e) à iCloud.</p>
-
-<p class="question">Les chiffres affichés sont-ils garantis exacts ?</p>
-<p>Vigie est un outil de suivi et d'estimation, pas un service de déclaration officielle. Les règles fiscales utilisées sont versionnées, datées et sourcées (Réglages → Règles fiscales embarquées). En cas de doute, vérifiez toujours sur <a href="https://www.autoentrepreneur.urssaf.fr">autoentrepreneur.urssaf.fr</a> et <a href="https://www.impots.gouv.fr">impots.gouv.fr</a>.</p>
-
-<p class="question">Comment débloquer les fonctionnalités Pro (scan de facture, etc.) ?</p>
-<p>Via l'abonnement in-app proposé dans l'application (Réglages → Débloquer Vigie Pro), après l'essai gratuit de 7 jours. Vous pouvez restaurer un achat existant avec « Restaurer mes achats ».</p>
+<p>Dans <strong>Réglages</strong>, puis <strong>Sauvegarde</strong>. Vous pouvez exporter un fichier de sauvegarde complet et le réimporter sur un autre appareil, y compris pour passer d'un iPhone à un Android ou l'inverse. Sur iPhone et iPad, vous pouvez aussi activer la synchronisation iCloud privée. Sur Android, la sauvegarde automatique du système s'applique si vous l'avez activée.</p>
 
 <p class="question">Comment supprimer mes données ?</p>
-<p>Supprimez l'application, ou supprimez individuellement vos encaissements/dépenses dans les livres correspondants.</p>
+<p>Supprimez l'application, ou supprimez individuellement vos écritures dans Mes comptes. Sur Android, la marche à suivre complète est sur la page <a href="./suppression-compte.html">suppression des données</a>.</p>
+
+<h2>Abonnement</h2>
+
+<p class="question">Comment débloquer Vigie Pro ?</p>
+<p>Dans <strong>Réglages</strong>, puis <strong>Débloquer Vigie Pro</strong>. L'abonnement mensuel ou annuel commence par un mois d'essai gratuit. Vous pouvez récupérer un abonnement existant avec « Restaurer mes achats » (iPhone) ou « Restaurer mon abonnement » (Android).</p>
+
+<p class="question">Comment résilier ?</p>
+<p>L'abonnement se gère dans votre magasin d'applications, pas dans Vigie : sur iPhone, Réglages, puis votre nom, puis Abonnements ; sur Android, Google Play, puis votre profil, puis Paiements et abonnements. Une résiliation pendant l'essai n'entraîne aucun prélèvement.</p>
+
+<h2>Les chiffres</h2>
+
+<p class="question">Les chiffres affichés sont-ils garantis exacts ?</p>
+<p>Vigie est un outil de suivi et d'estimation, pas un service de déclaration officielle. Les règles fiscales utilisées sont versionnées, datées et sourcées (Réglages, puis Règles fiscales embarquées). En cas de doute, vérifiez toujours sur <a href="https://www.autoentrepreneur.urssaf.fr">autoentrepreneur.urssaf.fr</a> et <a href="https://www.impots.gouv.fr">impots.gouv.fr</a>.</p>
 
 <h2>Signaler un bug</h2>
-<p>Merci d'indiquer si possible&nbsp;: ce que vous faisiez, ce qui s'est passé, le modèle de votre iPhone et la version d'iOS (Réglages iOS → Général → Informations).</p>
+<p>Merci d'indiquer si possible : ce que vous faisiez, ce qui s'est passé, le modèle de votre téléphone et sa version du système (iPhone : Réglages, Général, Informations ; Android : Paramètres, À propos du téléphone). Pour un souci d'import, joignez le fichier si vous le pouvez, après en avoir retiré ce que vous ne souhaitez pas partager.</p>
+
+<p class="maj">Mise à jour le 10 décembre 2026.</p>
 
 </body>
 </html>
